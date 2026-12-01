@@ -1,0 +1,45 @@
+{
+  "name": "jadwal-muhadarat",
+  "productName": "جدول المحاضرات",
+  "version": "1.0.0",
+  "description": "جدول المحاضرات - نسخة ويندوز",
+  "main": "main.js",
+  "author": "Jadwal",
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win --x64"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.jadwal.muhadarat",
+    "productName": "جدول المحاضرات",
+    "artifactName": "JadwalMuhadarat-${version}-${target}.${ext}",
+    "directories": {
+      "output": "dist",
+      "buildResources": "."
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "index.html",
+      "icon.png"
+    ],
+    "win": {
+      "icon": "icon.ico",
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "language": "1025"
+    }
+  }
+}
