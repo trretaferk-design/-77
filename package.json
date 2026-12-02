@@ -17,7 +17,6 @@
   "build": {
     "appId": "com.jadwal.muhadarat",
     "productName": "جدول المحاضرات",
-    "artifactName": "JadwalMuhadarat-${version}-${target}.${ext}",
     "directories": {
       "output": "dist",
       "buildResources": "."
@@ -30,16 +29,16 @@
     ],
     "win": {
       "icon": "icon.ico",
-      "target": [
-        "nsis",
-        "portable"
-      ]
+      "target": ["nsis", "portable"]
     },
     "nsis": {
       "oneClick": false,
       "allowToChangeInstallationDirectory": true,
       "createDesktopShortcut": true,
-      "language": "1025"
+      "artifactName": "JadwalMuhadarat-Setup-${version}.${ext}"
+    },
+    "portable": {
+      "artifactName": "JadwalMuhadarat-Portable-${version}.${ext}"
     }
   }
 }
